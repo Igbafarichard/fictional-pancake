@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: #f4f6f8;
+    overflow: hidden;
+}
+
+/* Welcome Page Animated Background */
+body {
+    height: 100vh;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        270deg,
+        #2ecc71,
+        #2c3e50,
+        #16a085,
+        #27ae60
+    );
+    background-size: 600% 600%;
+    animation: gradientMove 14s ease infinite;
+    overflow: hidden;
+}
+
+/* Gradient Motion */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Welcome Content */
+.welcome-container h1 {
+    font-size: 2.6rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.welcome-container p {
+    max-width: 620px;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+
+/* Fade-in effect */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* Title */
+.welcome-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    animation: fadeIn 1.3s ease-in-out;
+}
+
+/* Title */
+.welcome-container h1 {
+    font-size: 2.6rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #ecf0f1;
+}
+
+/* Main paragraph */
+.welcome-container p {
+    max-width: 620px;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #dfe6e9;
+}
+
+/* === Compact Welcome Page Scaling === */
+
+.welcome-container h1 {
+    font-size: 3rem;
+    color: #d1d5db;
+}
+
+.welcome-container p {
+    font-size: 0.95rem;
+}
+
+.sub-text {
+    font-size: 0.85rem;
+}
+
+.cta-btn {
+    padding: 10px 28px;
+    font-size: 0.9rem;
+}
+
+.features {
+    margin-top: 30px;
+    gap: 16px;
+}
+
+.feature-card {
+    padding: 16px;
+}
+
+.feature-card h3 {
+    font-size: 0.95rem;
+    color: #d1d5db;
+}
+
+.feature-card p {
+    font-size: 0.8rem;
+}
+
+/* Sub text */
+.sub-text {
+    margin-top: 10px;
+    font-style: italic;
+    color: #cfd8dc;
+}
+
+
+/* Sub text */
+.sub-text {
+    margin-top: 10px;
+    font-style: italic;
+    color: #666;
+}
+
+/* Call To Action Button */
+.cta-btn {
+    margin-top: 35px;
+    text-decoration: none;
+    padding: 14px 40px;
+    background: rgba(0, 0, 0, 0.15);
+    color: #f5f6fa;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* Hover */
+.cta-btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-3px);
+}
+
+/* Features container */
+.features {
+    margin-top: 45px;
+    width: 100%;
+    max-width: 950px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Individual feature cards */
+.feature-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    padding: 22px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    transition: all 0.35s ease;
+    text-align: left;
+}
+
+/* Card hover animation */
+.feature-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.18);
+}
+
+/* Card title */
+.feature-card h3 {
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+    color: #ecf0f1;
+    font-weight: 500;
+}
+
+/* Card text */
+.feature-card p {
+    font-size: 0.9rem;
+    color: #dfe6e9;
+    line-height: 1.5;
+}
+
+
+.welcome-container p,
+.feature-card p {
+    color: #cfd8dc;
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.12);
+}
+
+.welcome-container h1,
+.feature-card h3 {
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.18);
+}
+

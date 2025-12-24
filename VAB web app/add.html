@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Announcement</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        if (!localStorage.getItem("isAdmin")) {
+            window.location.href = "login.html";
+        }
+    </script>
+</head>
+<body>
+
+    <!-- Dark Mode
+
+    <label class="switch">
+    <input type="checkbox" id="modeToggle" onchange="toggleMode()">
+    <span class="slider"></span>
+    </label>
+     -->
+<div class="center-page">
+    <div class="announcement">
+        <h2>Add New Announcement</h2>
+
+        <label>Title</label>
+        <input type="text" id="title">
+
+        <label>Message</label>
+        <textarea id="message"></textarea>
+
+        <button onclick="addAnnouncement()">Post Announcement</button>
+        <input type="file" id="imageUpload" accept="image/*">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+
+</html>

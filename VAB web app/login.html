@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+<body class="login-body">
+
+<div class="login-container">
+    <h2>Admin Login</h2>
+    <p class="login-subtitle">Village Announcement System</p>
+
+    <label>Username</label>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button id="confirmLoginBtn">Login</button>
+</div>
+
+<!-- Login Modal -->
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <h3>Confirm Login</h3>
+        <p>Do you want to login as admin?</p>
+        <div class="modal-actions">
+            <button id="cancelLoginBtn">Cancel</button>
+            <button id="confirmLoginBtn">Login</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
